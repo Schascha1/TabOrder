@@ -66,10 +66,10 @@ a CUDA-enabled PyTorch build and pass `--device cuda` to the quickstart.
 
 Both checkpoints are included in the repository and load through the same API:
 
-| Checkpoint | Training | Parameters |
-| --- | --- | --- |
-| `checkpoints/taborder-gp-small.pth` | Additive GP SCMs with 5–10 variables, without causal-order supervision | 2,899,473 |
-| `checkpoints/taborder-cc18-ctr23.pth` | Joint fine-tuning on CC18 and CTR23 | 2,767,888 |
+| Checkpoint | Training |
+| --- | --- |
+| `checkpoints/taborder-gp-small.pth` | Additive GP SCMs with 5–10 variables, without causal-order supervision |
+| `checkpoints/taborder-cc18-ctr23.pth` | Joint fine-tuning on CC18 and CTR23 |
 
 ```python
 from taborder import load_model
