@@ -14,7 +14,7 @@ Sascha Xu, Sarah Mameche, and Jilles Vreeken · **NeurIPS 2026**
 
 ![Prediction under intervention in a three-variable chain](examples/figure1.png)
 
-*Figure 1 from the paper, reconstructed from the saved predictions. The task is
+*The task is
 to predict the mediator Y in X → Y → Z, before and after an intervention on the
 mechanism generating Z. Green and orange points show observational and
 intervened predictions; the black curve is the generating function.*
@@ -136,17 +136,7 @@ python examples/quickstart.py --checkpoint runs/smoke.pth
 ```
 
 The compact trainer saves weights and configuration for inference. It starts a
-new run and does not support resuming. For checkpoint provenance and the scope
-of the included experiments, see the [release notes](RELEASE_NOTES.md).
-
-## Development
-
-```sh
-python -m unittest discover -s tests -v
-```
-
-CI runs the tests and executes the introductory notebook, making its figures
-and metrics available as a workflow artifact.
+new run and does not support resuming.
 
 ## Citation
 
@@ -161,7 +151,6 @@ NeurIPS, 2026.
   title     = {Learning Causal Orderings for In-Context Tabular Prediction},
   author    = {Xu, Sascha and Mameche, Sarah and Vreeken, Jilles},
   booktitle = {Advances in Neural Information Processing Systems},
-  year      = {2026},
-  url       = {https://eda.rg.cispa.io/pubs/2026/taborder-xu,mameche,vreeken.pdf}
+  year      = {2026}
 }
 ```
